@@ -1,3 +1,10 @@
+## [5.0.5](https://github.com/pawcoding/astro-integration-pocketbase/compare/v5.0.4...v5.0.5) (2026-12-03)
+
+### 🏗 Dependency updates
+
+* **deps:** update dependencies ([030d7bc](https://github.com/pawcoding/astro-integration-pocketbase/commit/030d7bc3a259a7a913fb73f7e80085b0de12c0fe))
+* **deps:** update dependency semantic-release to v26 ([78fd35f](https://github.com/pawcoding/astro-integration-pocketbase/commit/78fd35f60b55b2aa72d7eb0450a0d86445076159))
+
 ## [5.0.4](https://github.com/pawcoding/astro-integration-pocketbase/compare/v5.0.3...v5.0.4) (2026-11-01)
 
 ### 🏗 Dependency updates
