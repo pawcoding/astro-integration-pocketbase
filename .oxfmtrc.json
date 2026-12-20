@@ -2,7 +2,9 @@
   "$schema": "./node_modules/oxfmt/configuration_schema.json",
   "trailingComma": "none",
   "printWidth": 80,
-  "sortPackageJson": {},
+  "sortPackageJson": {
+    "sortScripts": true
+  },
   "sortImports": {
     "newlinesBetween": false
   },
