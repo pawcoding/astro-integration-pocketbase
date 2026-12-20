@@ -1,3 +1,11 @@
+## [5.0.6](https://github.com/pawcoding/astro-integration-pocketbase/compare/v5.0.5...v5.0.6) (2026-12-20)
+
+* **knip:** setup knip for dead-code reporting ([f6f382c](https://github.com/pawcoding/astro-integration-pocketbase/commit/f6f382ce8438a17c291299ba7555081ed33f8c2b))
+
+### 🏗 Dependency updates
+
+* **deps:** update dev dependencies ([3c6138b](https://github.com/pawcoding/astro-integration-pocketbase/commit/3c6138b9e6fbcb60ab42d5b200f67ec39af06bca))
+
 ## [5.0.5](https://github.com/pawcoding/astro-integration-pocketbase/compare/v5.0.4...v5.0.5) (2026-12-03)
 
 ### 🏗 Dependency updates
