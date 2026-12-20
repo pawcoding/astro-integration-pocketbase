@@ -57,3 +57,7 @@ jobs:
           # Build
           - name: 🏗️ Build code
             run: npm run build
+
+          # Check for dead code
+          - name: ✂️ Run knip
+            run: npm run knip -- --reporter github-actions
